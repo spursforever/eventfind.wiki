@@ -1,1 +1,1 @@
-Welcome to the solo-project wiki!
+Welcome to the eventfind's wiki!
