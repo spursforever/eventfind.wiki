@@ -11,3 +11,6 @@
 ## 3. Tickets
 * Logged-in user can register events that peak their interest
 * User can also cancel registration
+
+## 4. Categories
+* Logged-in user can view events on specific categories
