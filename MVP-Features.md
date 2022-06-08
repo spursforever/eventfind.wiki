@@ -1,6 +1,7 @@
 ## 1. Users Auth
 * Users can sign up, log in, and log out.
 * Users can log in as a new user.
+* User can log in as a demo user.
 
 ## 2.Events
 * Everyone can view the events
@@ -14,3 +15,6 @@
 
 ## 4. Categories
 * Logged-in user can view events on specific categories
+
+## 5. Search
+* All users can search events 
